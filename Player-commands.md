@@ -1,4 +1,6 @@
-For full list of player commands check `scripts/commands` directory.
+For full list of available player commands check `scripts/commands` directory.
+
+You can find additional command and scripts in [remod-userscripts](https://github.com/vasyahuyasa/remod-userscripts) repository.
 
 **legend:**
   * **perm** - permission: 1 - all players, 2 - masters, 3 admins only
@@ -9,7 +11,7 @@ For full list of player commands check `scripts/commands` directory.
 |---------|------|-------------|
 | #help \(cmd\) | 1 | Shows info about command or list of server commands |
 | #pm \[cn\] \[txt\] | 1 | Sends private message to player |
-| #persist \[1\|0\] | 2 | Dont shufle teams |
+| #persist \[1\|0\] | 2 | Don\`t shufle teams |
 | #specall \[1\|0\] | 2 | Spectate or unspectate all players |
 | #restart | 2 | Restart map |
 | #getip \[cn\] | 2 | Show player ip |
