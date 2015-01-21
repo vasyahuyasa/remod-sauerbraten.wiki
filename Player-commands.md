@@ -1,4 +1,5 @@
 For full list of player commands check `scripts/commands` directory.
+
 **legend:**
   * **perm** - permission: 1 - all players, 2 - masters, 3 admins only
   * **[ ]** - required parameter
