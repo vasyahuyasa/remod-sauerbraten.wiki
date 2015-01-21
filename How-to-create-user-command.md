@@ -4,7 +4,7 @@ At start, if you want to create scripts for remod you should know cubescript, yo
 
 ### Listing of our example command
 
-```
+```lisp
 // our callback function command
 cmd_example = [
 	// $arg1 - caller cn
@@ -32,16 +32,16 @@ After we wrote function we should register it as player command:
 
 Explanation of each parameter:
 
-*registercommand* – function which register our command
+`registercommand` – function which register our command
 
-*"example"* – command name which user should type 
+`"example"` – command name which user should type 
 
-*cmd_example* – function which executes when user call command
+`cmd_example` – function which executes when user call command
 
-*2* – who can use that function (1 - any player, 2 -- masters, 3 - admins only)
+`2` – who can use that function (1 - any player, 2 -- masters, 3 - admins only)
 
-*s* – parameters what user should pass (s - string, for full list of parameters mnemonics see /docs/guide.html)
+`s` – parameters what user should pass (s - string, for full list of parameters mnemonics see /docs/guide.html)
 
-*"example [msg] ^f1Command example"* – help string which user see whn type #help example.
+`"example [msg] ^f1Command example"` – help string which user see whn type #help example.
 
 If you want unregister that player command you can use `unregistercommand "example"` in other script.
