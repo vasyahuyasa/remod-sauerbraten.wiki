@@ -1,1 +1,1 @@
-Complete list of cubescript command and events can be found at server documentation `docs/guide.html`
+Complete list of cubescript command and events can be found in server documentation at `docs/guide.html`
