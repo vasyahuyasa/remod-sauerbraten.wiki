@@ -4,7 +4,7 @@ At start, if you want to create scripts for remod you should know cubescript, yo
 
 ### Listing of our example command
 
-```lisp
+```
 // our callback function command
 cmd_example = [
 	// $arg1 - caller cn
