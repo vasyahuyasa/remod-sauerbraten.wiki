@@ -7,6 +7,7 @@
 ##General commands
 ###Player control
 | **command** | **description** |
+|-------------|-----------------|
 | getname [cn] (s) | return name of player |
 | getip [name] (s)| return ip address of player |
 | getfrags [name] (n) | return frags of client |
@@ -36,6 +37,8 @@
 | getcn [name] (cn) | return cn of player |
 
 ###Server control
+| **command** | **description** |
+|-------------|-----------------|
 | getmap (s) | return name of current map on server |
 | getmode (n) | return game mode |
 | mastermode [n] | change server mastermode to n |
@@ -60,6 +63,8 @@
 **legend:**
   * **R** - read only parameters
   * **RW** - read write parameters
+| **command** | **description** |
+|-------------|-----------------|
 | $pause [1|0] | *RW* pause game |
 | $persist [1|0] | *RW* disable shuffle teams |
 | $totalmillis | *R* return server uptime in milliseconds |	 
@@ -70,12 +75,18 @@
 | $imissiontime | *RW* set intermisson time in millis (default 10000) |
 
 ##GeoIP
+| **command** | **description** |
+|-------------|-----------------|
 | getcountry [ip] (s) | return country by ip |
 
 ##Rcon
+| **command** | **description** |
+|-------------|-----------------|
 | rconpass [s] | password for rcon |
 
 ##IRC bot
+| **command** | **description** |
+|-------------|-----------------|
 | ircsay [s] | say something in irc-channel |
 | $verbose | shows irc output yes/no |
 | ircfilter | undocumented yet |
