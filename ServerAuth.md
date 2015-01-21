@@ -33,6 +33,7 @@ The syntax to add a key is as follows:
 
     adduser NAME DOMAIN PUBLICKEY PERMISSION
 
+
     adduser butcher butchers.su +deb49b9c5a3c7fc3ba4c6ca33406cf06525cf38ee0760e40 a
 
 Permissions are like following:
@@ -47,13 +48,15 @@ Now open up your autoexec.cfg (config) and add your private key like this
 
     authkey NAME PRIVKEY DOMAIN
 
+
     //You can probably leave the "" out, but it prevents from bugs with multiple servers
     authkey "butcher" "8bc7103dac2459f096e6dbc84239604315d870619dfa7b6a" "butchers.su"
 
 After we saved autoexec.cfg, we can connect to the server and claim permissions via
 
     /auth authdomain
- 
+
+
     /auth butchers.su
 
 ----
