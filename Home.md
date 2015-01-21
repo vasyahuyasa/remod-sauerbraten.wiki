@@ -1,0 +1,9 @@
+Welcome to the remod-sauerbraten wiki!
+
+ServerAuth
+Events
+Maprotation
+HowToCreateUserCommand
+CubeScriptCommands
+Installation
+PlayerCommands
