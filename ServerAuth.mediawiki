@@ -21,7 +21,7 @@ and change it to a domain you like (lets say, our server is rb2.butchers.su)
 serverauth "butchers.su" 
 }}}
 
-Now we need to add authkeys. You can generate authkey-pairs ingame (using the _/authkey_ command) or using external tools, which are also included in the source folder of remod.
+Now we need to add authkeys. You can generate authkey-pairs ingame (using the `/authkey` command) or using external tools, which are also included in the source folder of remod.
 {{{
 //Some example key
 private key: 8bc7103dac2459f096e6dbc84239604315d870619dfa7b6a
@@ -44,7 +44,7 @@ That's the server part for now, you can restart your server again.
 
 == Client setup ==
 Now open up your autoexec.cfg (config) and add your private key like this
-_authkey NAME PRIVKEY DOMAIN_
+`authkey NAME PRIVKEY DOMAIN`
 {{{
 //You can probably leave the "" out, but it prevents from bugs with multiple servers
 authkey "butcher" "8bc7103dac2459f096e6dbc84239604315d870619dfa7b6a" "butchers.su"
