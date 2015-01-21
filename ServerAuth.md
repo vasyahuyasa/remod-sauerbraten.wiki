@@ -1,4 +1,4 @@
-#This site is a short introduction, how authkeys work in collect version
+This site is a short introduction, how authkeys work in collect version
 
 ## Setup
 
@@ -13,12 +13,15 @@ I'm going to describe it all with example keys / domains, please beware these ar
 
 Open up the server-init.cfg in your server folder.
 Search the following line:
+
     serverauth ""
 
 and change it to a domain you like (lets say, our server is rb2.butchers.su)
+
     serverauth "butchers.su"
 
 Now we need to add authkeys. You can generate authkey-pairs ingame (using the `/authkey` command) or using external tools, which are also included in the source folder of remod.
+
     //Some example key
     private key: 8bc7103dac2459f096e6dbc84239604315d870619dfa7b6a
     public key: +deb49b9c5a3c7fc3ba4c6ca33406cf06525cf38ee0760e40
@@ -27,6 +30,7 @@ Lets add the authkeys to server:
 * On a vanilla server, open up server-init.cfg
 * On a remod server, you can choose either server-init.cfg or auth.cfg (auth.cfg is prefferable)
 The syntax to add a key is as follows:
+
     adduser NAME DOMAIN PUBLICKEY PERMISSION
 
     adduser butcher butchers.su +deb49b9c5a3c7fc3ba4c6ca33406cf06525cf38ee0760e40 a
@@ -40,12 +44,14 @@ That's the server part for now, you can restart your server again.
 
 ## Client setup
 Now open up your autoexec.cfg (config) and add your private key like this
+
     authkey NAME PRIVKEY DOMAIN
 
     //You can probably leave the "" out, but it prevents from bugs with multiple servers
     authkey "butcher" "8bc7103dac2459f096e6dbc84239604315d870619dfa7b6a" "butchers.su"
 
 After we saved autoexec.cfg, we can connect to the server and claim permissions via
+
     /auth authdomain
  
     /auth butchers.su
@@ -59,11 +65,12 @@ For setting up authkeys via a database, you need to do these steps:
 * Reload authkeys (optionally)
 
 Load the syncauth module uncommenting the following lines in your server-init.cfg
+
     // local file with authkeys
     // authfile "auth.cfg" THIS LINE SHOULD PROBABLY BE COMMENTED IF YOU USE DATABASE
     // set empty if you dont want load authkeys from database with #syncauth else set to "default", not recomended to use with sqlite
     auth_db = "default"
-
+    
     // Execute module
     exec "scripts/modules/syncauth.cfg"'
 
