@@ -26,7 +26,7 @@ After this, copy `server-init.cfg.default` to `server-init.cfg` and you can run 
 ```
 chmod u+x remod
 ./remod
-``
+```
 
 If you want to run server in daemon mode start it with follow command line parameters:
 ```
