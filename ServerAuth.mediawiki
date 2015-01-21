@@ -4,17 +4,20 @@
 
 For setting up authkeys on your server you need to change the following things, step by step (I go into detail later).
 I'm going to describe it all with example keys / domains, please beware these are for demonstration and should neither be used nor be guaranted!
- # Adding / changing your serverauth (your "domain")
- # Adding authkeys through the auth.cfg file
- # Add your authkey to your client
+# Adding / changing your serverauth (your "domain")
+# Adding authkeys through the auth.cfg file
+# Add your authkey to your client
 
 
 == Setting up the server ==
 
 Open up the server-init.cfg in your server folder.
 Search the following line:
+
 <code>serverauth ""</code>
+
 and change it to a domain you like (lets say, our server is rb2.butchers.su)
+
 <code>serverauth "butchers.su"</code>
 
 Now we need to add authkeys. You can generate authkey-pairs ingame (using the `/authkey` command) or using external tools, which are also included in the source folder of remod.
@@ -55,21 +58,21 @@ After we saved autoexec.cfg, we can connect to the server and claim permissions 
 ----
 == Setup your authkeys with a database ==
 For setting up authkeys via a database, you need to do these steps:
- # Set up a database (please check guide.html for instructions)
- # Load syncauth module
- # Add authkeys via database
- # Reload authkeys (optionally)
+# Set up a database (please check guide.html for instructions)
+# Load syncauth module
+# Add authkeys via database
+# Reload authkeys (optionally)
 
 Load the syncauth module uncommenting the following lines in your server-init.cfg
 {{{
-// local file with authkeys
+'// local file with authkeys
 // authfile "auth.cfg" THIS LINE SHOULD PROBABLY BE COMMENTED IF YOU USE DATABASE
 
 // set empty if you dont want load authkeys from database with #syncauth else set to "default", not recomended to use with sqlite
 auth_db = "default"
 
 // Execute module
-exec "scripts/modules/syncauth.cfg"
+exec "scripts/modules/syncauth.cfg"'
 }}}
 
 After restarting the server you should see an auth table in your database, values are the same as in the authfiles, the authdomain (specified in server-init.cfg / serverauth) gets appended automaticly.
