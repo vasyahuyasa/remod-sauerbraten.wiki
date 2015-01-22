@@ -2,6 +2,7 @@ Remod implementation based on JSON-RPC 1.0 version. Network part implemented in 
 
 * Remod server can listen incoming JSON connection
 * Remod server can establish outcoming JSON connections
+* Remote clients can subscribe to remod events
 
 ##Incoming JSON connection
 ###Setup
@@ -115,3 +116,9 @@ Server anser
     "id": 2
 }
 ```
+
+###Outcoming JSON connections
+For work with other server or web application at first you need establish connection and authenticate
+
+
+###subscribe to events
