@@ -110,7 +110,7 @@ After that our server able to execute that code and return result string. On loc
 Server anser
 ```json
 {
-    "result": "_params "a1" "a2")` and get in `$test` variable value `RPC test: arg1=a1, arg2=a2",
+    "result": "RPC test: arg1=a1, arg2=a2",
     "error": null,
     "id": 2
 }
