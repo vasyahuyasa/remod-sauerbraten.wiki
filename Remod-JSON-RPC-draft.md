@@ -164,10 +164,14 @@ Content-Length: ...
 ```
 
 After successful authentication we can send JSON-RPC request with follow cubescript code:
-    jsonsend $handle 0 "updateStatus" "online" 5 6 8 9 "server 5"
+```
+jsonsend $handle 0 "updateStatus" "online" 5 6 8 9 "server 5"
+```
 
 Syntax of `jsonsend` command is follow:
-    jsonsend [notification] [handle] [method] [params]
+```
+jsonsend [notification] [handle] [method] [params]
+```
 
 * `notification` - can be 0 or 1, if notification is 1 then to request will be added `id` field, it mean that response from remote client is necessarily, otherwise there no response from remote client.
 * `handle` - connection handler, created by `jsonconnect` command.
