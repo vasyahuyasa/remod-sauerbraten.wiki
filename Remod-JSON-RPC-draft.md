@@ -12,8 +12,8 @@ jsonport 8082
 jsonauth user1 qwerty123
 jsonauth user2 abc000
 ```
-`jsonport` TCP port to listen;
-`jsonauth` login and password pair for access to server RPC, if in config file no jsonauth command then anonymous connections allowed;
+* `jsonport` - TCP port to listen
+* `jsonauth` - login and password pair for access to server RPC, if in config file no jsonauth command then anonymous connections allowed;
 
 ###Authentication
 At first remote client should authorize, if in config not single `jsonauth` that mean remod JSON act in anonymous mode and accept any connections.
@@ -51,7 +51,7 @@ Content-Length: ...
 If name and password not match then server return authorization failure
 
 ```json
-HTTP/1.1 503 OK
+HTTP/1.1 403 OK
 Server: Remod
 Content-Type: application/json-rpc
 Content-Length: ...
@@ -120,5 +120,71 @@ Server anser
 ###Outcoming JSON connections
 For work with other server or web application at first you need establish connection and authenticate
 
+For create connection you need to use follow cubescript code
 
-###subscribe to events
+```
+handle = (jsonconnect "http://api.server.org:8082/remod/rpc" "user1" "qwerty123")
+```
+
+`handle` is handler of established connection, if handler below 0 it mean some error.
+
+`handle` value is:
+* `above 0` - no error
+* `-1` - connection error
+* `-2` - authentication error)
+
+Code above do follow http requests:
+```json
+POST /remod/rpc HTTP/1.1
+Host: api.server.org:8082
+Content-Type: application/json-rpc
+Content-Length: ...
+
+{
+    "method": "authenticate",
+    "params": {
+        "name": "user1",
+        "password": "qwerty123"
+    },
+    "id": 0
+}
+```
+
+Then we get answer about successful authentication:
+```json
+HTTP/1.1 200 OK
+Content-Type: application/json-rpc
+Content-Length: ...
+
+{
+    "result": 1,
+    "error": null,
+    "id": 0
+}
+```
+
+After successful authentication we can send JSON-RPC request with follow cubescript code:
+    jsonsend $handle 0 "updateStatus" "online" 5 6 8 9 "server 5"
+
+Syntax of `jsonsend` command is follow:
+    jsonsend [notification] [handle] [method] [params]
+
+* `notification` - can be 0 or 1, if notification is 1 then to request will be added `id` field, it mean that response from remote client is necessarily, otherwise there no response from remote client.
+* `handle` - connection handler, created by `jsonconnect` command.
+* `method` - method name to put in request
+* `params` - list of parameters to put in request
+
+Code above will produce next JSON code:
+```json
+POST /remod/rpc HTTP/1.1
+Host: api.server.org:8082
+Content-Type: application/json-rpc
+Content-Length: ...
+
+{
+    "method": "updateStatus",
+    "params": [ "online", "5", "6", "8", "9", "server 5" ]
+}
+```
+
+###Subscribe to events
