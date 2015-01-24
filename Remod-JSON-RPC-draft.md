@@ -8,10 +8,12 @@ Remod implementation based on JSON-RPC 1.0 version. Network part implemented in 
 ###Setup
 Configuration parameters in `server-init.cfg`
 ```
+jsonrpc 1
 jsonport 8082
 jsonauth user1 qwerty123
 jsonauth user2 abc000
 ```
+* `jsonrpc` - `0` or `1` enable incoming JSON-RPC connections
 * `jsonport` - TCP port to listen
 * `jsonauth` - login and password pair for access to server RPC, if in config file no jsonauth command then anonymous connections allowed;
 
