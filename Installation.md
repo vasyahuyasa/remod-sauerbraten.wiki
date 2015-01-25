@@ -6,6 +6,11 @@ Open the remod-rXXX folder.
 Customize your server (edit server-init.cfg) & start it with server.bat
 
 ##Linux
+In order to build remod you will the need to install the following depencies
+ * GCC/Clang and make
+ * zlib1 development library
+ * automake & autotools
+
 It is recommed to fetch the newest git version of remod.
 (You need to have the newest git version installed)
 If you want to do a new server,simply type in:
