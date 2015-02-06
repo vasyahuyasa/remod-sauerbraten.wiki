@@ -10,12 +10,12 @@ Configuration parameters in `server-init.cfg`
 ```
 jsonrpc 1
 jsonport 8082
-jsonauth user1 qwerty123
-jsonauth user2 abc000
+jsonauth kdhgkjhstyda56s75d634
+jsonauth fjkhkj65o73498623fhgs
 ```
 * `jsonrpc` - `0` or `1` enable incoming JSON-RPC connections
 * `jsonport` - TCP port to listen
-* `jsonauth` - login and password pair for access to server RPC, if in config file no jsonauth command then anonymous connections allowed;
+* `jsonauth` - user defined token to access server RPC, if in config file no jsonauth command then anonymous connections allowed;
 
 ###Authentication
 At first remote client should authorize, if in config not single `jsonauth` that mean remod JSON act in anonymous mode and accept any connections.
@@ -28,14 +28,13 @@ Content-Length: ...
 {
     "method": "authenticate",
     "params": {
-        "name": "user1",
-        "password": "qwerty123"
+        "token": "kdhgkjhstyda56s75d634"
     },
     "id": 0
 }
 ```
 
-If name and password match to any `jsonauth` or remod JSON act in anonymous mode then answer is successful
+If match match to any `jsonauth` or remod JSON act in anonymous mode then answer is successful
 
 ```json
 HTTP/1.1 200 OK
@@ -50,7 +49,7 @@ Content-Length: ...
 }
 ```
 
-If name and password not match then server return authorization failure
+If token not match then server return authorization failure
 
 ```json
 HTTP/1.1 403 OK
@@ -125,7 +124,7 @@ For work with other server or web application at first you need establish connec
 For create connection you need to use follow cubescript code
 
 ```
-handle = (jsonconnect "http://api.server.org:8082/remod/rpc" "user1" "qwerty123")
+handle = (jsonconnect "http://api.server.org:8082/remod/rpc" "kdhgkjhstyda56s75d634")
 ```
 
 `handle` is handler of established connection, if handler below 0 it mean some error.
@@ -145,8 +144,7 @@ Content-Length: ...
 {
     "method": "authenticate",
     "params": {
-        "name": "user1",
-        "password": "qwerty123"
+        "token": "kdhgkjhstyda56s75d634"
     },
     "id": 0
 }
