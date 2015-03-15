@@ -10,6 +10,7 @@ In order to build remod you will the need to install the following depencies
  * GCC/Clang and make
  * zlib1 development library
  * automake & autotools
+ * libtool
 
 It is recommed to fetch the newest git version of remod.
 (You need to have the newest git version installed)
