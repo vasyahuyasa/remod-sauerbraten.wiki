@@ -1,4 +1,4 @@
-Remod implementation based on JSON-RPC 1.0 version. Network part implemented in plain sockets and because of that there no support of https protocol.
+Remod implementation based on JSON-RPC 2.0 version. Network part implemented in plain sockets and because of that there no support of https protocol.
 
 * Remod server can listen incoming JSON connection
 * Remod server can establish outcoming JSON connections
@@ -26,6 +26,7 @@ Content-Type: application/json-rpc
 Content-Length: ...
 
 {
+    "jsonrpc": "2.0",
     "method": "authenticate",
     "params": {
         "token": "kdhgkjhstyda56s75d634"
@@ -43,6 +44,7 @@ Content-Type: application/json-rpc
 Content-Length: ...
 
 {
+    "jsonrpc": "2.0",
     "result": 1,
     "error": null,
     "id": 0
@@ -58,6 +60,7 @@ Content-Type: application/json-rpc
 Content-Length: ...
 
 {
+    "jsonrpc": "2.0",
     "result": null,
     "error": "Authentication failure",
     "id": 0
@@ -72,6 +75,7 @@ Next example show how to get list of all client numbers on server.
 Client request
 ```json
 {
+    "jsonrpc": "2.0",
     "method": "listclients",
     "params": [],
     "id": 1
@@ -81,6 +85,7 @@ Client request
 Server answer
 ```json
 {
+    "jsonrpc": "2.0",
     "result": "1 2 3 5 7 13",
     "error": null,
     "id": 1
@@ -100,6 +105,7 @@ jsonrpc_test_params = [
 After that our server able to execute that code and return result string. On local machine we can execute that code with follow line `test = (jsonrpc_test_params "a1" "a2")` and get in `$test` variable value `RPC test: arg1=a1, arg2=a2`. The code before is equivalent next JSON-RPC request
 ```json
 {
+    "jsonrpc": "2.0",
     "method": "jsonrpc_test_params",
     "params": [
         "a1",
@@ -112,6 +118,7 @@ After that our server able to execute that code and return result string. On loc
 Server anser
 ```json
 {
+    "jsonrpc": "2.0",
     "result": "RPC test: arg1=a1, arg2=a2",
     "error": null,
     "id": 2
@@ -142,6 +149,7 @@ Content-Type: application/json-rpc
 Content-Length: ...
 
 {
+    "jsonrpc": "2.0",
     "method": "authenticate",
     "params": {
         "token": "kdhgkjhstyda56s75d634"
@@ -157,6 +165,7 @@ Content-Type: application/json-rpc
 Content-Length: ...
 
 {
+    "jsonrpc": "2.0",
     "result": 1,
     "error": null,
     "id": 0
@@ -186,6 +195,7 @@ Content-Type: application/json-rpc
 Content-Length: ...
 
 {
+    "jsonrpc": "2.0",
     "method": "updateStatus",
     "params": [ "online", "5", "6", "8", "9", "server 5" ]
 }
