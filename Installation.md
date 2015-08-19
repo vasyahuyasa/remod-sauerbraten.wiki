@@ -21,10 +21,17 @@ git submodule init
 git submodule update
 ```
 
+Compile it:
+```
+cd src
+make
+```
+
 If you want to update your old server,do it like this:
 ```
 cd remod-rXXX/
 git pull
+cd src
 make
 ```
 
