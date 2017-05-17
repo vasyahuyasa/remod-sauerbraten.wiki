@@ -5,7 +5,7 @@ Independent daemon provides API for control Remod server. A daemon connect to a 
 * Daemon can provide rcon console output
 * Daemon can show information about a remod server gathered with extinfo
 
-##Daemon configuration
+## Daemon configuration
 A daemon store configuration in json formatted config file.
 ```json
 {
