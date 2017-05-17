@@ -1,11 +1,11 @@
-##Windows
+## Windows
 Download the newest remod-rXXX.zip file
 Decompress the remod-rXXX-bin.zip
 (XXX is the revision number of your build)
 Open the remod-rXXX folder.
 Customize your server (edit server-init.cfg) & start it with server.bat
 
-##Linux
+## Linux
 In order to build remod you will the need to install the following depencies
  * GCC/Clang and make
  * zlib1 development library
