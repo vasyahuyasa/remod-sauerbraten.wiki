@@ -4,8 +4,8 @@ Remod implementation based on JSON-RPC 2.0 version. Network part implemented in 
 * Remod server can establish outcoming JSON connections
 * Remote clients can subscribe to remod events
 
-##Incoming JSON connection
-###Setup
+## Incoming JSON connection
+### Setup
 Configuration parameters in `server-init.cfg`
 ```
 jsonrpc 1
@@ -17,7 +17,7 @@ jsonauth fjkhkj65o73498623fhgs
 * `jsonport` - TCP port to listen
 * `jsonauth` - user defined token to access server RPC, if in config file no jsonauth command then anonymous connections allowed;
 
-###Authentication
+### Authentication
 At first remote client should authorize, if in config not single `jsonauth` that mean remod JSON act in anonymous mode and accept any connections.
 
 ```json
@@ -67,7 +67,7 @@ Content-Length: ...
 }
 ```
 
-###Simple communication
+### Simple communication
 After successful authentication remod can recive commands and execute it as cubescript.
 
 Next example show how to get list of all client numbers on server.
@@ -125,7 +125,7 @@ Server anser
 }
 ```
 
-###Outcoming JSON connections
+### Outcoming JSON connections
 For work with other server or web application at first you need establish connection and authenticate
 
 For create connection you need to use follow cubescript code
@@ -201,4 +201,4 @@ Content-Length: ...
 }
 ```
 
-###Subscribe to events
+### Subscribe to events
