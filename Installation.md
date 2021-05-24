@@ -1,9 +1,7 @@
 ## Windows
-Download the newest remod-rXXX.zip file
-Decompress the remod-rXXX-bin.zip
-(XXX is the revision number of your build)
-Open the remod-rXXX folder.
-Customize your server (edit server-init.cfg) & start it with server.bat
+Download the [latest remod version](https://github.com/vasyahuyasa/remod-sauerbraten/releases/latest) from the [releases page](https://github.com/vasyahuyasa/remod-sauerbraten/releases), unzip it, rename the `server-init.cfg.default` file to `server-init.cfg` and run `remod.exe`.
+
+To configure your server just edit the server-init.cfg and restart the remod.exe.
 
 ## Linux
 In order to build remod you will the need to install the following depencies
