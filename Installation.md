@@ -15,8 +15,6 @@ It is recommed to fetch the newest git version of remod.
 If you want to do a new server,simply type in:
 ```
 git clone https://github.com/vasyahuyasa/remod-sauerbraten.git
-git submodule init
-git submodule update
 ```
 
 Compile it:
