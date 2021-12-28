@@ -13,3 +13,4 @@ Full list of available cubescript commands can be found in `docs/guide.html` doc
 * [How To Create User Command](https://github.com/vasyahuyasa/remod-sauerbraten/wiki/How-to-create-user-command)
 * [Cube Script Commands](https://github.com/vasyahuyasa/remod-sauerbraten/wiki/Cube-script-commands)
 * [Player Commands](https://github.com/vasyahuyasa/remod-sauerbraten/wiki/Player-commands)
+* [Discord bot](discord-bot)
